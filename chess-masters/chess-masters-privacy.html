@@ -503,13 +503,13 @@
           <span class="meta-divider">•</span>
           <span class="meta-item"><strong>Package:</strong> <code>com.karmakardevelopers.chess</code></span>
           <span class="meta-divider">•</span>
-          <span class="meta-item"><strong>Effective Date:</strong> November 25, 2026</span>
+          <span class="meta-item"><strong>Effective Date:</strong> December 14, 2026</span>
           <span class="meta-divider">•</span>
-          <span class="meta-item"><strong>Last Updated:</strong> November 25, 2026</span>
+          <span class="meta-item"><strong>Last Updated:</strong> December 14, 2026</span>
         </div>
 
         <div class="privacy-commitment">
-          <strong>Privacy Commitment:</strong> Welcome to <strong>Chess Masters</strong>, developed and published by <strong>Karmakar Developers</strong> ("we", "our", or "us"). Chess Masters is playable without an account, does <strong>not</strong> collect or store your email address, stores match histories and progress locally on your device, contains no third-party advertising SDKs, and never sells your personal information. This Privacy Policy explains how we collect, use, store, share, and protect information when you use Chess Masters on Android.
+          <strong>Privacy Commitment:</strong> Welcome to <strong>Chess Masters</strong>, developed and published by <strong>Karmakar Developers</strong> ("we", "our", or "us"). Chess Masters is playable without an account as a Guest User, stores match histories and custom content locally on your device, contains no third-party advertising SDKs, never sells your personal information, and provides direct in-app account deletion. This Privacy Policy explains how we collect, use, store, share, and protect information when you use Chess Masters on Android.
         </div>
       </div>
 
@@ -530,11 +530,18 @@
         <section id="summary-key-practices">
           <h2>2. Summary of Key Privacy Practices</h2>
           <ul>
-            <li><strong>Playable Without an Account:</strong> You can use Chess Masters as a <strong>Guest User</strong> for offline chess matches, engine analysis, tactical puzzles, coach mode, and interactive lessons without signing in.</li>
-            <li><strong>No Email Collection:</strong> Chess Masters does <strong>not</strong> use Firebase Authentication and does <strong>not</strong> collect or store your email address.</li>
+            <li><strong>Playable Without an Account:</strong> You can use Chess Masters as a <strong>Guest User</strong> for offline chess matches, adaptive engine play, tactical puzzles, coach mode, board creation, and interactive lessons without signing in.</li>
+            <li>
+              <strong>Two Separate, Optional Sign-In Methods:</strong>
+              <ul>
+                <li><strong>Google Account Sign-In:</strong> Optional for free play, and required to purchase or restore <strong>Chess Masters Pro</strong> plans or manage your account profile.</li>
+                <li><strong>Google Play Games Services:</strong> Optional and completely independent from Google Sign-In, used solely for global Elo Leaderboards and displaying your public gamer tag.</li>
+              </ul>
+            </li>
             <li><strong>No Advertising SDKs &amp; No Data Selling:</strong> Chess Masters does <strong>not</strong> display third-party advertisements and does <strong>not</strong> sell, rent, or trade your personal information to third parties.</li>
-            <li><strong>On-Device Storage First:</strong> Match histories, puzzle progress, statistics, app preferences, and free daily usage counters are stored locally on your device.</li>
-            <li><strong>Minimal Permissions:</strong> Chess Masters does not request access to your camera, microphone, contacts, SMS, call logs, precise location, or external photo/media storage.</li>
+            <li><strong>On-Device Storage First:</strong> Match histories, puzzle progress, custom boards, statistics, app preferences, and daily free-tier puzzle allowances are stored locally on your device.</li>
+            <li><strong>In-App Account Deletion:</strong> Signed-in users can permanently delete their account and associated profile data directly inside the App via <strong>More → Account Management → Menu (⋮) → Delete Account</strong>.</li>
+            <li><strong>Minimal Permissions:</strong> Chess Masters does not request access to your camera, microphone, contacts, SMS, call logs, precise location, or broad external photo/media storage permissions.</li>
           </ul>
         </section>
 
@@ -542,61 +549,82 @@
         <section id="information-we-collect">
           <h2>3. Information We Collect and Process</h2>
 
-          <h3>A. Optional Google Play Games Services v2 Sign-In &amp; Leaderboards</h3>
+          <h3>A. Optional Google Account Sign-In</h3>
           <p>
-            You may optionally choose to sign in using <strong>Google Play Games Services (PGS v2)</strong>. When you sign in, Google Play Games Services provides the App with your gaming profile information:
+            You may optionally sign in with a <strong>Google Account</strong> (required if you want to purchase or restore <strong>Chess Masters Pro</strong>). When you sign in, standard profile information is provided:
+          </p>
+          <ul>
+            <li><strong>Account Identifier:</strong> A unique user identifier</li>
+            <li><strong>Email Address:</strong> Your Google Account email address</li>
+            <li><strong>Display Name:</strong> Your profile display name</li>
+            <li><strong>Profile Photo:</strong> Your public profile picture (used to display your avatar inside the App)</li>
+          </ul>
+          <p>
+            <strong>Purpose:</strong> To authenticate your session, display your account profile in the App, link <strong>Chess Masters Pro</strong> purchases and entitlements across sessions and devices, and pre-fill basic contact details if you choose to email support via <strong>Contact Us</strong>.
+          </p>
+
+          <h3>B. Optional Google Play Games Services Sign-In &amp; Leaderboards</h3>
+          <p>
+            Independently of your Google Account sign-in, you may optionally connect <strong>Google Play Games Services</strong> for global leaderboards. When connected, Google Play Games Services provides:
           </p>
           <ul>
             <li><strong>Player Identifier:</strong> Your Google Play Games Player ID</li>
-            <li><strong>Gamer Name:</strong> Your Google Play Games display name</li>
-            <li><strong>Player Avatar Image URI:</strong> Used to display and locally cache your gamer avatar inside the App</li>
-            <li><strong>Leaderboard Score (Chess Elo Rating):</strong> When signed in, your Elo rating may be submitted to and displayed on the <strong>Chess Masters</strong> Google Play Games Leaderboard</li>
+            <li><strong>Gamer Name &amp; Title:</strong> Your Play Games display name and title</li>
+            <li><strong>Player Avatar:</strong> Your gamer avatar image URI</li>
+            <li><strong>Leaderboard Score (Chess Elo Rating):</strong> Your Elo rating submitted to the public <strong>Chess Masters</strong> Leaderboard</li>
           </ul>
           <p>
-            <strong>Purpose:</strong> To personalize your player badge, synchronize your Chess Elo rating, and display rankings on the public/in-app Leaderboard.<br>
-            <strong>Optionality:</strong> Signing in is completely optional; you may use the App in Guest mode at any time without submitting leaderboard scores. When you view the Leaderboard, public leaderboard entries (display names, avatars, ranks, and Elo scores of ranked players) are retrieved from Google Play Games Services.
+            <strong>Purpose:</strong> To display your Play Games profile in <strong>Account Management</strong> and <strong>Leaderboard</strong>, submit your Chess Elo score, and retrieve global leaderboard standings (display names, avatars, ranks, and Elo scores of ranked players).
           </p>
 
-          <h3>B. In-App Purchases &amp; Subscription Information</h3>
+          <h3>C. In-App Purchases, Subscriptions &amp; Purchase Management</h3>
           <p>
-            Chess Masters offers optional paid upgrades (<strong>Chess Masters Pro</strong> — Monthly, Yearly, and Lifetime plans) processed through <strong>Google Play Billing</strong> and managed via <strong>RevenueCat</strong>.
+            Chess Masters offers optional paid upgrades (<strong>Chess Masters Pro</strong> — Monthly, Yearly, and Lifetime plans) processed through <strong>Google Play Billing</strong> and managed via our purchase management service (<strong>RevenueCat</strong>).
           </p>
           <ul>
-            <li>We and RevenueCat process <strong>purchase tokens, order/transaction identifiers, product IDs, entitlement status (<code>chess_masters_pro</code>), subscription renewal/expiration status, and an anonymous app user ID</strong> assigned by RevenueCat.</li>
+            <li><strong>Account &amp; Entitlement Data:</strong> We process purchase tokens, order/transaction identifiers, product IDs, Pro entitlement status, and subscription renewal/expiration dates linked to your signed-in account user identifier.</li>
+            <li>
+              <strong>Device &amp; Regional Diagnostics (When Signed In):</strong> To support cross-device entitlement validation, storefront pricing context, and customer support troubleshooting, the App syncs basic non-sensitive device and session metadata:
+              <ul>
+                <li>Account email address and display name</li>
+                <li>App version, Play Store storefront country code, device language, device model, and Android OS version</li>
+              </ul>
+            </li>
             <li><strong>Payment Information:</strong> Credit card numbers, UPI/bank details, and billing addresses are handled exclusively by <strong>Google Play</strong> and are never collected, accessed, or stored by Karmakar Developers or Chess Masters.</li>
           </ul>
 
-          <h3>C. Locally Stored Game, Learning, and Usage Data (On-Device Only)</h3>
+          <h3>D. Locally Stored Game, Puzzle &amp; Content Data (On-Device Only)</h3>
           <p>
-            The following data is created and stored <strong>strictly on your device</strong> (using Android Room SQLite database, <code>SharedPreferences</code>, and Jetpack DataStore) and is not uploaded to a developer-hosted game server:
+            The following data is created and stored <strong>strictly on your device</strong> within the app's secure private sandbox storage and is not uploaded to a developer-hosted game server:
           </p>
           <ul>
             <li>Saved and completed chess game records, move histories, and match results</li>
-            <li>Puzzle ratings, solved/attempted puzzle progress, learning guide progress, and chess statistics</li>
-            <li>Appearance, board theme, 2D/3D style, sound, vibration, coach voice, and auto-update preferences</li>
-            <li>Cached Google Play Games avatar thumbnails for smooth offline/UI rendering</li>
-            <li>Daily free-tier usage counters (Game Reviews, Chess Puzzles, Play with Coach sessions, and Assistance actions) used to enforce daily limits and reset locally each day</li>
+            <li>Custom boards, custom puzzles, puzzle ratings, solved/attempted puzzle progress, learning guide progress, challenge progress, and chess statistics</li>
+            <li>Appearance settings, board themes, piece styles, sound, vibration, coach voice, and auto-update preferences</li>
+            <li>Daily free-tier puzzle allowance counters (which reset locally every day) and per-game board analysis counters</li>
+            <li><strong>Exported Puzzle Diagrams:</strong> When you tap Download on a created puzzle, the App renders a PNG diagram locally on your device and saves it directly to your device's Pictures folder using standard scoped media storage without requesting broad storage permissions.</li>
           </ul>
 
-          <h3>D. Audio &amp; Voice Features (Text-to-Speech)</h3>
+          <h3>E. Audio &amp; Voice Features (Text-to-Speech)</h3>
           <p>
             Chess Masters uses Android's system <strong>Text-to-Speech (TTS)</strong> framework (such as Google Speech Services or an installed compatible TTS engine) to read coaching explanations and puzzle learning tips aloud.
           </p>
           <ul>
-            <li>Voice synthesis happens through your device's installed TTS service. Chess Masters does <strong>not</strong> request the <code>RECORD_AUDIO</code> permission and does <strong>not</strong> record voice input from your microphone.</li>
+            <li>Voice synthesis occurs through your device's installed TTS service. Chess Masters does <strong>not</strong> record voice input or access your microphone.</li>
           </ul>
 
-          <h3>E. Automatically Processed Technical &amp; Security Data</h3>
-          <p>
-            When features requiring network connectivity are used (Google Play Games sign-in/leaderboards, purchase verification/restoration, or checking Google Play In-App Updates), standard network and platform metadata (such as IP address, app version, OS version, and service instance identifiers) may be processed temporarily by our infrastructure providers (<strong>Google LLC</strong> and <strong>RevenueCat</strong>) to fulfill the request, maintain security, prevent fraud, and verify app integrity.
-          </p>
+          <h3>F. Customer Support &amp; Platform Services</h3>
+          <ul>
+            <li><strong>Contact Us (Support Email):</strong> If you tap <strong>Contact Us</strong> in the <strong>About</strong> screen, the App prepares a draft email in your device's email app addressed to <a href="mailto:karmakar.developers@gmail.com"><code>karmakar.developers@gmail.com</code></a> pre-filled with your account email/display name (if signed in), Pro status, active product ID, app version, device model, and Android version. Nothing is transmitted unless you choose to send the email.</li>
+            <li><strong>Google Play In-App Updates &amp; In-App Review:</strong> Used to check for official App updates (configurable in Settings) and allow you to submit Play Store ratings/reviews via <strong>Send Feedback</strong>. Standard platform and network metadata (such as IP address and app/OS version) may be processed temporarily by <strong>Google LLC</strong> and our infrastructure providers to fulfill requests, maintain security, and prevent fraud.</li>
+          </ul>
         </section>
 
         <!-- 4. App Permissions Used -->
         <section id="app-permissions">
           <h2>4. App Permissions Used</h2>
           <p>
-            Chess Masters declares only the minimum Android permissions required for core functionality:
+            Chess Masters declares only the minimum Android permissions and package queries required for core functionality:
           </p>
           <div class="table-wrapper">
             <table>
@@ -609,19 +637,23 @@
               <tbody>
                 <tr>
                   <td><code>android.permission.INTERNET</code></td>
-                  <td>Required for optional Google Play Games Services sign-in and Leaderboards, Google Play Billing / RevenueCat purchase verification, and Google Play In-App Updates.</td>
+                  <td>Required for optional Google Account Sign-In, Google Play Games Services, Google Play Billing / purchase verification, and Google Play In-App Updates/Review.</td>
                 </tr>
                 <tr>
                   <td><code>android.permission.ACCESS_NETWORK_STATE</code></td>
-                  <td>Used to detect offline/online connectivity cleanly before leaderboard sync, purchase checks, or network-backed TTS voice checks.</td>
+                  <td>Used to detect offline/online connectivity before leaderboard sync, purchase checks, or network-backed TTS voice checks.</td>
                 </tr>
                 <tr>
                   <td><code>android.permission.VIBRATE</code></td>
-                  <td>Provides optional haptic feedback during chess piece moves and invalid-move alerts (can be disabled in Settings).</td>
+                  <td>Provides optional haptic feedback during chess piece moves and invalid-move alerts (configurable in Settings).</td>
                 </tr>
                 <tr>
-                  <td><code>TTS_SERVICE</code> Package Queries</td>
+                  <td><code>TTS_SERVICE</code> &amp; Speech Engine Queries</td>
                   <td>Allows Android to bind to installed Text-to-Speech engines (<code>com.google.android.tts</code> / compatible TTS providers) for coach voice narration.</td>
+                </tr>
+                <tr>
+                  <td><code>mailto:</code> Intent Query</td>
+                  <td>Allows the <strong>Contact Us</strong> action in the About screen to open your installed email application.</td>
                 </tr>
               </tbody>
             </table>
@@ -634,10 +666,10 @@
           <p>We use the information described above strictly to:</p>
           <ol>
             <li>Provide, operate, and maintain core offline and online features of Chess Masters.</li>
-            <li>Authenticate optional Google Play Games Services v2 sessions, display your gamer profile badge, and synchronize Elo leaderboard standings.</li>
-            <li>Process, verify, unlock, and restore <strong>Chess Masters Pro</strong> subscriptions and Lifetime purchases.</li>
-            <li>Enforce daily free usage quotas locally on your device.</li>
-            <li>Check for official App updates via Google Play In-App Updates (configurable in Settings).</li>
+            <li>Authenticate optional Google Sign-In and Google Play Games Services sessions, display your profile in <strong>Account Management</strong>, and synchronize global Elo leaderboard standings.</li>
+            <li>Process, verify, unlock, and restore <strong>Chess Masters Pro</strong> subscriptions and Lifetime purchases tied to your signed-in account.</li>
+            <li>Enforce daily free puzzle allowances locally on your device.</li>
+            <li>Check for official App updates via Google Play In-App Updates and handle user-initiated support or feedback requests.</li>
             <li>Prevent fraudulent transactions, unauthorized access, and leaderboard/purchase abuse, and comply with legal obligations.</li>
           </ol>
         </section>
@@ -646,7 +678,7 @@
         <section id="third-party-services">
           <h2>6. Third-Party Services &amp; Data Sharing</h2>
           <p>
-            We do <strong>not</strong> sell your personal data. We rely only on trusted platform and billing service providers to deliver optional online and purchase functionality:
+            We do <strong>not</strong> sell your personal data. We share necessary data only with the following platform, authentication, and billing providers:
           </p>
           <div class="table-wrapper">
             <table>
@@ -660,21 +692,27 @@
               </thead>
               <tbody>
                 <tr>
-                  <td><strong>Google Play Games Services (Google LLC)</strong></td>
-                  <td>Play Games Player ID, Gamer Name, Avatar image URI, Elo leaderboard scores</td>
-                  <td>Optional gaming identity, profile badge, and global Elo Leaderboard</td>
+                  <td><strong>Google Authentication &amp; Identity Services (Google LLC)</strong></td>
+                  <td>User ID, Email Address, Display Name, Profile Photo URL</td>
+                  <td>Optional Google Sign-In, account verification, and identity linking for Pro entitlements</td>
                   <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></td>
                 </tr>
                 <tr>
-                  <td><strong>Google Play Billing &amp; In-App Updates (Google LLC)</strong></td>
-                  <td>Purchase tokens/status, update availability checks, device/Play Store app metadata</td>
-                  <td>Payment processing, license verification, and official Play Store app updates</td>
+                  <td><strong>Google Play Games Services (Google LLC)</strong></td>
+                  <td>Play Games Player ID, Gamer Name, Avatar image URI, Elo leaderboard scores</td>
+                  <td>Optional gaming identity, Play Games profile status, and global Elo Leaderboard</td>
+                  <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></td>
+                </tr>
+                <tr>
+                  <td><strong>Google Play Billing, In-App Updates &amp; In-App Review (Google LLC)</strong></td>
+                  <td>Purchase tokens/status, update/review session metadata</td>
+                  <td>Payment processing, license verification, Play Store reviews, and official app updates</td>
                   <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></td>
                 </tr>
                 <tr>
                   <td><strong>RevenueCat</strong></td>
-                  <td>Purchase tokens, product IDs, entitlement status, anonymous app user ID</td>
-                  <td>Cross-session subscription management and purchase restoration</td>
+                  <td>User ID, email, display name, app/device metadata (device model, OS version, app version, storefront country, language), purchase tokens, and entitlement status</td>
+                  <td>Cross-session subscription management, entitlement verification, and purchase restoration</td>
                   <td><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">RevenueCat Privacy Policy</a></td>
                 </tr>
               </tbody>
@@ -686,35 +724,48 @@
         <section id="data-security">
           <h2>7. Data Security &amp; Encryption</h2>
           <ul>
-            <li><strong>In Transit:</strong> All network communications with Google Play Games Services, Google Play Billing, Google Play In-App Updates, and RevenueCat are encrypted using industry-standard <strong>HTTPS / TLS</strong>.</li>
-            <li><strong>At Rest:</strong> Local chess records, preferences, cached avatars, and usage counters reside within Android's application sandbox storage. Gaming identity and billing records are protected by Google Play and RevenueCat security controls.</li>
+            <li><strong>In Transit:</strong> All network communications with authentication, gaming, billing, and platform services are encrypted using industry-standard <strong>HTTPS / TLS</strong>.</li>
+            <li><strong>At Rest:</strong> Local chess records, custom content, preferences, and usage counters reside within Android's secure application sandbox storage. Cloud authentication and billing records are protected by enterprise security controls.</li>
             <li>While we implement reasonable administrative and technical safeguards, no method of electronic transmission or storage is 100% secure.</li>
           </ul>
         </section>
 
-        <!-- 8. Data Retention & Deletion Policy -->
+        <!-- 8. Data Retention & Account Deletion Policy -->
         <section id="data-retention-deletion">
-          <h2>8. Data Retention &amp; Deletion Policy (Google Play Account &amp; Data Deletion)</h2>
+          <h2>8. Data Retention &amp; Account Deletion Policy</h2>
 
-          <h3>A. Deleting Local App Data</h3>
+          <h3>A. In-App Account Deletion</h3>
+          <p>You can delete your Chess Masters account directly inside the App at any time:</p>
+          <ol>
+            <li>Open <strong>More → Account Management</strong>.</li>
+            <li>Tap the <strong>three-dots menu (⋮)</strong> in the top-right title bar and select <strong>Delete Account</strong>.</li>
+            <li>Review the confirmation warning and confirm <strong>Delete Account</strong>.</li>
+          </ol>
+          <p><strong>What happens when you confirm account deletion:</strong></p>
           <ul>
-            <li>Uninstalling <strong>Chess Masters</strong> or selecting <strong>Clear Storage / Clear Data</strong> in Android Settings immediately deletes all locally stored game histories, puzzle progress, cached avatars, preferences, and daily usage counters from your device.</li>
-            <li>Active Google Play purchases remain tied to your Google Play account and can be restored via <strong>Restore</strong> on the Pro screen after reinstalling.</li>
+            <li>Your authentication user account is permanently deleted.</li>
+            <li>All user profile and device metadata synced with our purchase management service are cleared and your in-app billing session is signed out.</li>
+            <li><strong>Unrecoverable Action &amp; Subscription Notice:</strong> Deleting your account permanently disconnects your in-app account data and removes in-app access to active purchases or subscriptions associated with that account and cannot be recovered. <strong>Deleting your in-app account does NOT automatically cancel an active recurring Google Play subscription.</strong> To avoid future renewal charges, you must cancel active subscriptions in the <strong>Google Play Store</strong> (<strong>Profile Icon → Payments &amp; subscriptions → Subscriptions → Chess Masters</strong>).</li>
           </ul>
 
-          <h3>B. Signing Out &amp; Managing Play Games / Cloud Records</h3>
+          <h3>B. Managing Google Play Games &amp; Local Device Data</h3>
           <ul>
-            <li>You can sign out of Google Play Games inside <strong>Settings</strong> / <strong>Leaderboard</strong> in the App, and manage or delete your Play Games profile and game data directly in the <strong>Google Play Games</strong> app or your Google Account settings (<code>myaccount.google.com</code>).</li>
-            <li>
-              <strong>Requesting Deletion of Billing/Support Records:</strong> Because RevenueCat retains anonymous entitlement/purchase records linked to your RevenueCat anonymous App User ID, you may request deletion of associated RevenueCat customer records (to the extent permitted by law) by contacting us:
-              <ul>
-                <li><strong>Email:</strong> <a href="mailto:developers.karmakar@gmail.com">developers.karmakar@gmail.com</a></li>
-                <li><strong>Subject Line:</strong> <code>Data Deletion Request – Chess Masters</code></li>
-                <li><strong>Details to Include:</strong> Your Google Play order ID (if applicable) or Google Play Games Gamer Name / Player ID.</li>
-              </ul>
-            </li>
-            <li>Upon verifying your request, we will submit deletion for associated RevenueCat customer records within <strong>30 days</strong>, except where retention of transaction records is required for tax, accounting, or fraud-prevention legal compliance.</li>
+            <li><strong>Google Play Games:</strong> You can connect or sign out of Google Play Games independently using the toggle in <strong>More → Account Management</strong>, and manage or delete your Play Games profile/game data in the <strong>Google Play Games</strong> app or your Google Account (<code>myaccount.google.com</code>).</li>
+            <li><strong>Local Data:</strong> Uninstalling <strong>Chess Masters</strong> or selecting <strong>Clear Storage / Clear Data</strong> in Android Settings immediately deletes all locally stored game histories, custom boards/puzzles, puzzle progress, preferences, and daily usage counters from your device.</li>
           </ul>
+
+          <h3>C. Email Data Deletion Requests</h3>
+          <p>
+            If you wish to request deletion of any residual customer/transaction profile metadata or support correspondence (to the extent permitted by law), contact us at (or submit a request via our <a href="chess-masters-account-deletion.html">Account &amp; Data Deletion Request Form</a>):
+          </p>
+          <ul>
+            <li><strong>Email:</strong> <a href="mailto:developers.karmakar@gmail.com">developers.karmakar@gmail.com</a></li>
+            <li><strong>Subject Line:</strong> <code>Data Deletion Request – Chess Masters</code></li>
+            <li><strong>Details to Include:</strong> Your Google Account email address used in the App and, if applicable, your Google Play order ID.</li>
+          </ul>
+          <p>
+            Upon verifying your request, we will process deletion within <strong>30 days</strong>, except where retention of transaction records is required for tax, accounting, or fraud-prevention legal compliance.
+          </p>
         </section>
 
         <!-- 9. Children's Privacy -->
@@ -724,7 +775,7 @@
             Chess Masters is intended for a general audience and is <strong>not</strong> directed to children under the age of <strong>13</strong> (or the equivalent minimum age of digital consent in your jurisdiction, such as 16 in certain EEA countries). We do not knowingly collect personal information from children under 13 without verifiable parental consent.
           </p>
           <p>
-            If you are a parent or legal guardian and believe your child has submitted personal data through optional online services without your consent, please contact us at <a href="mailto:developers.karmakar@gmail.com">developers.karmakar@gmail.com</a>, and we will promptly address your request.
+            If you are a parent or legal guardian and believe your child has provided personal information through optional sign-in or online services without your consent, please contact us at <a href="mailto:developers.karmakar@gmail.com">developers.karmakar@gmail.com</a>, and we will promptly address your request.
           </p>
         </section>
 
@@ -736,9 +787,9 @@
           </p>
           <ul>
             <li><strong>Access &amp; Portability:</strong> Request information about personal data processed via our service providers.</li>
-            <li><strong>Correction:</strong> Update your Gamer Name or avatar through your Google Play Games profile.</li>
-            <li><strong>Deletion / Erasure:</strong> Delete local app data on your device, manage/remove your Play Games profile data via Google, or request RevenueCat record deletion (see Section 8).</li>
-            <li><strong>Withdrawal of Consent &amp; Restriction:</strong> Sign out of Google Play Games, disable vibration/coach voice/auto-update in Settings, or use the App purely offline in Guest mode at any time.</li>
+            <li><strong>Correction:</strong> Update your name, email, or avatar through your Google Account or Google Play Games profile.</li>
+            <li><strong>Deletion / Erasure:</strong> Delete your in-app account via <strong>Account Management → Menu (⋮) → Delete Account</strong>, delete local app data on your device, manage Play Games data via Google, or request record deletion via email (see Section 8).</li>
+            <li><strong>Withdrawal of Consent &amp; Restriction:</strong> Sign out of Google Account or Google Play Games at any time in <strong>Account Management</strong>, disable vibration/coach voice/auto-update in <strong>Settings</strong>, or use the App offline in Guest mode.</li>
             <li><strong>CCPA/CPRA Notice (California Residents):</strong> We do not sell or share personal information for cross-context behavioral advertising.</li>
             <li><strong>EEA/UK Supervisory Authority:</strong> You have the right to lodge a complaint with your local data protection authority if you believe your rights have been infringed.</li>
           </ul>
@@ -751,7 +802,7 @@
         <section id="international-transfers">
           <h2>11. International Data Transfers</h2>
           <p>
-            Our third-party infrastructure providers (<strong>Google LLC</strong> and <strong>RevenueCat</strong>) may process Play Games, update, or purchase verification metadata on servers located in the United States or other jurisdictions outside your country of residence. Where applicable, such transfers are governed by standard contractual safeguards and adequacy mechanisms provided by those vendors.
+            Our third-party infrastructure providers (<strong>Google LLC</strong>, <strong>Firebase</strong>, and <strong>RevenueCat</strong>) may process authentication, leaderboard, update, or purchase verification metadata on servers located in the United States or other jurisdictions outside your country of residence. Where applicable, such transfers are governed by standard contractual safeguards and adequacy mechanisms provided by those vendors.
           </p>
         </section>
 
@@ -773,7 +824,8 @@
             <img src="../images/karmakar-developers-logo.png" alt="Karmakar Developers" style="width: 52px; height: 52px; border-radius: 12px; object-fit: cover; border: 1px solid #c4eec4; flex-shrink: 0;" />
             <div style="min-width: 0; max-width: 100%; flex: 1 1 200px; overflow-wrap: anywhere; word-break: break-word;">
               <div><strong>Developer:</strong> Karmakar Developers</div>
-              <div><strong>Email:</strong> <a href="mailto:developers.karmakar@gmail.com">developers.karmakar@gmail.com</a></div>
+              <div><strong>Privacy &amp; Deletion Email:</strong> <a href="mailto:developers.karmakar@gmail.com">developers.karmakar@gmail.com</a></div>
+              <div><strong>Support Email:</strong> <a href="mailto:karmakar.developers@gmail.com">karmakar.developers@gmail.com</a></div>
               <div><strong>Application:</strong> Chess Masters (<code>com.karmakardevelopers.chess</code>)</div>
             </div>
           </div>
@@ -798,41 +850,46 @@
                 <tr>
                   <td><strong>Does your app collect or share any required user data types?</strong></td>
                   <td><strong>Yes</strong></td>
-                  <td>Optional Google Play Games Services v2 profile/leaderboard + Purchase History / App User IDs for Pro upgrades.</td>
+                  <td>Optional Google Sign-In, optional Play Games Services v2 profile/leaderboard, and purchase/subscription management for Pro upgrades.</td>
                 </tr>
                 <tr>
                   <td><strong>Is all data encrypted in transit?</strong></td>
                   <td><strong>Yes</strong></td>
-                  <td>HTTPS/TLS for Google Play Games Services, Google Play Billing, In-App Updates, and RevenueCat.</td>
+                  <td>HTTPS/TLS for authentication, Play Games Services, Google Play Billing, In-App Updates/Review, and purchase management.</td>
                 </tr>
                 <tr>
                   <td><strong>Do you provide a way for users to request that their data is deleted?</strong></td>
-                  <td><strong>Yes</strong></td>
-                  <td>Via email deletion request (<code>developers.karmakar@gmail.com</code>), Google Play Games data controls, and local Clear Storage / uninstall.</td>
+                  <td><strong>Yes (In-App + Support Email)</strong></td>
+                  <td>In-app deletion via <strong>More → Account Management → Menu (⋮) → Delete Account</strong>, plus email deletion request (<code>developers.karmakar@gmail.com</code>), Play Games controls, and local Clear Storage/uninstall.</td>
                 </tr>
                 <tr>
                   <td><strong>Personal Info — Name</strong></td>
-                  <td>Collected (Optional) • App Functionality &amp; Personalization</td>
-                  <td>Google Play Games Gamer Name (collected only if user signs into Play Games).</td>
+                  <td>Collected (Optional) • Shared with purchase service (when signed in) • App Functionality, Account Management &amp; Personalization</td>
+                  <td>Google Display Name (on Google Sign-In) and Play Games Gamer Name (on Play Games Sign-In).</td>
                 </tr>
                 <tr>
                   <td><strong>Personal Info — Email Address</strong></td>
-                  <td><strong>Not Collected</strong></td>
-                  <td>Firebase Auth was removed; app does not request or access user email.</td>
+                  <td>Collected (Optional) • Shared with purchase service (when signed in) • App Functionality, Account Management &amp; Support</td>
+                  <td>Collected when user signs into Google Account; synced for purchase validation and optionally pre-filled when user opens Contact Us email.</td>
                 </tr>
                 <tr>
                   <td><strong>Personal Info — User IDs</strong></td>
-                  <td>Collected (Optional / Required for Pro) • Shared with RevenueCat (for purchases) &amp; Google Play Games • App Functionality, Fraud Prevention &amp; Account Management</td>
-                  <td>Play Games Player ID (on optional sign-in) and RevenueCat anonymous App User ID (for Pro entitlements).</td>
+                  <td>Collected (Optional / Required for Pro) • Shared with authentication, purchase &amp; Google Play Games services • App Functionality, Fraud Prevention &amp; Account Management</td>
+                  <td>Account User ID (used for purchase entitlement verification) and Play Games Player ID (on optional Play Games sign-in).</td>
                 </tr>
                 <tr>
-                  <td><strong>App Activity / Other User-Generated or Game Content</strong></td>
+                  <td><strong>Device Info / App Metadata</strong></td>
+                  <td>Collected (Optional, when signed in for Pro/Billing) • Shared with purchase service • App Functionality &amp; Diagnostics</td>
+                  <td>Device model, operating system version, app version, storefront country code, and language preferences synced for subscription validation and support.</td>
+                </tr>
+                <tr>
+                  <td><strong>App Activity / Game Content</strong></td>
                   <td>Collected (Optional) • App Functionality</td>
-                  <td>Chess Elo score submitted to Google Play Games Leaderboard when signed in. Local games/puzzles stay on device only.</td>
+                  <td>Chess Elo score submitted to Google Play Games Leaderboard when signed into Play Games. Local games, custom boards, and custom puzzles remain on device only.</td>
                 </tr>
                 <tr>
                   <td><strong>Financial Info — Purchase History</strong></td>
-                  <td>Collected (Optional, if Pro purchased) • Shared with RevenueCat / Google Play • App Functionality &amp; Fraud Prevention</td>
+                  <td>Collected (Optional, if Pro purchased) • Shared with Google Play &amp; purchase service • App Functionality &amp; Fraud Prevention</td>
                   <td>Subscription/one-time entitlement verification &amp; purchase restoration. No raw card/bank info collected.</td>
                 </tr>
                 <tr>
