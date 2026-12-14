@@ -469,18 +469,18 @@
           <!-- Focused Image Display Card -->
           <div class="focused-card">
             <div class="focused-info">
-              <span class="focused-tag" id="focused-tag">Home &amp; Modes</span>
-              <h2 class="focused-headline" id="focused-headline">Play Modes &amp; Quick Launch</h2>
+              <span class="focused-tag" id="focused-tag">Play • Learn • Improve</span>
+              <h2 class="focused-headline" id="focused-headline">Chess Masters — All-in-One Chess Studio</h2>
               <p class="focused-subtext" id="focused-subtext">
-                Jump straight into Quick Play, Play with Computer, Play with Friend, or Advanced Play, with instant access to Puzzles, Coach, Level Up, and Statistics.
+                Experience real 3D chess, 100,000+ tactical puzzles, voice-guided tactics, and detailed performance tracking.
               </p>
             </div>
 
             <div class="image-stage" id="focused-image-stage" title="Click to view full resolution">
               <img
                 id="focused-image"
-                src="../images/chess-masters/play_home.jpg"
-                alt="Chess Masters - Play Modes Home Screen"
+                src="../images/chess-masters/chess_masters_overview.png"
+                alt="Chess Masters - Play, Learn, Improve Feature Overview"
               />
               <div class="enlarge-overlay-badge">
                 <span class="material-symbols-outlined" style="font-size: 15px;">fullscreen</span>
@@ -489,14 +489,14 @@
             </div>
           </div>
 
-          <!-- All 7 Feature Screens Grid -->
+          <!-- All 8 Feature Screens Grid -->
           <div>
             <div class="grid-header">
               <div>
-                <h2>All 7 Feature Screens</h2>
+                <h2>All 8 Feature Screens</h2>
                 <p>Click any screen to view in full resolution</p>
               </div>
-              <span class="badge-pill badge-neutral">7 Screens</span>
+              <span class="badge-pill badge-neutral">8 Screens</span>
             </div>
 
             <div class="screens-grid" id="screens-grid">
@@ -543,67 +543,76 @@
     <script>
       const SHOWCASE_DATA = [
         {
-          id: 'play-home',
-          src: '../images/chess-masters/play_home.jpg',
-          alt: 'Chess Masters - Play Modes Home Screen',
-          title: 'Play Modes',
-          tag: 'Home & Modes',
-          headline: 'Play Modes & Quick Launch',
-          subtext: 'Jump straight into Quick Play, Play with Computer, Play with Friend, or Advanced Play, with instant access to Puzzles, Coach, Level Up, and Statistics.'
+          id: 'chess-masters-overview',
+          src: '../images/chess-masters/chess_masters_overview.png',
+          alt: 'Chess Masters - Play, Learn, Improve Feature Overview',
+          title: 'Chess Masters',
+          tag: 'Play • Learn • Improve',
+          headline: 'Chess Masters — All-in-One Chess Studio',
+          subtext: 'Experience real 3D chess, 100,000+ tactical puzzles, voice-guided tactics, and detailed performance tracking.'
         },
         {
-          id: 'chess-board-2d',
-          src: '../images/chess-masters/chess_board_2d.jpg',
-          alt: 'Chess Masters - 2D Chess Board and Match Controls',
-          title: '2D Chess Board',
-          tag: 'Classic Gameplay',
-          headline: '2D Chess Board & Controls',
-          subtext: 'Clean, crisp 2D chessboard with live timers, captured piece evaluation, move navigation (Back, Live, Forward), Hints, Undo, and Game Review.'
-        },
-        {
-          id: 'chess-board-3d',
-          src: '../images/chess-masters/chess_board_3d.jpg',
-          alt: 'Chess Masters - Interactive 3D Chess Board Mode',
-          title: '3D Chess Board',
-          tag: 'Immersive 3D',
-          headline: 'Interactive 3D Chess Board',
-          subtext: 'Switch seamlessly between 2D and 3D views with realistic wooden board textures and intuitive camera pan, zoom, and rotation controls.'
-        },
-        {
-          id: 'chess-board-3d-fullscreen',
-          src: '../images/chess-masters/chess_board_3d_fullscreen.jpg',
-          alt: 'Chess Masters - Fullscreen 3D Chess Board Perspective',
-          title: '3D Fullscreen View',
-          tag: 'Landscape 3D',
-          headline: '3D Fullscreen Board Angle',
-          subtext: 'Expand into full-screen 3D perspective with floating camera angle controls for an authentic over-the-board tournament feel.'
-        },
-        {
-          id: 'chess-puzzles',
-          src: '../images/chess-masters/chess_puzzles.jpg',
-          alt: 'Chess Masters - Daily Puzzles, Skill Levels and Tactical Categories',
-          title: 'Chess Puzzles',
-          tag: 'Tactical Training',
-          headline: 'Daily & Tactical Puzzles',
-          subtext: 'Sharpen your tactical vision with Daily Puzzles, 6 skill levels from Beginner (400–1199) to Master (2400+), and themes like Checkmate, Fork, and Pin.'
+          id: 'real-3d-chess',
+          src: '../images/chess-masters/real_3d_chess.png',
+          alt: 'Chess Masters - Real 3D Chess with 360° Rotation, Zoom, and Fullscreen View',
+          title: 'Real 3D Chess',
+          tag: '3D Gameplay',
+          headline: 'Real 3D Chess with Full View Controls',
+          subtext: 'Enjoy 360° board rotation, smooth zoom in/out, camera angle presets, and full-screen tournament mode.'
         },
         {
           id: 'play-with-coach',
-          src: '../images/chess-masters/play_with_coach.jpg',
-          alt: 'Chess Masters - Play with Coach Studio Setup',
+          src: '../images/chess-masters/play_with_coach.png',
+          alt: 'Chess Masters - Play with Coach with Feedback of Every Move',
           title: 'Play with Coach',
-          tag: 'Coach Studio',
-          headline: 'Interactive Coach Studio',
-          subtext: 'Configure time controls, side selection, and choose Guided Mode for step-by-step coaching on every move or Independent Mode with coach intervention.'
+          tag: 'Move Feedback',
+          headline: 'Play with Coach & Instant Move Feedback',
+          subtext: 'Get live move-by-move coaching feedback, pattern recognition hints, and retry options in 2D or 3D mode.'
         },
         {
-          id: 'statistics',
-          src: '../images/chess-masters/statistics.jpg',
-          alt: 'Chess Masters - Performance Statistics and Move Quality Analysis',
-          title: 'Statistics & Analysis',
+          id: 'chess-puzzles',
+          src: '../images/chess-masters/chess_puzzles.png',
+          alt: 'Chess Masters - Sharpen Your Chess Skills with 100,000 Puzzles',
+          title: '100,000+ Puzzles',
+          tag: 'Tactical Training',
+          headline: 'Sharpen Skills with 100,000+ Puzzles',
+          subtext: 'Solve tactical puzzles across motifs like Fork and Pin with move progression, streaks, scores, and 2D/3D board toggle.'
+        },
+        {
+          id: 'learn-tactics-voice-guide',
+          src: '../images/chess-masters/learn_tactics_voice_guide.png',
+          alt: 'Chess Masters - Learn Chess Tactics with Voice Guide',
+          title: 'Voice Tactics Guide',
+          tag: 'Guided Learning',
+          headline: 'Learn Chess Tactics with Voice Guide',
+          subtext: 'Step through 162 interactive tactical guides like King Attraction and Forks with voice narration and replay controls.'
+        },
+        {
+          id: 'create-puzzles-boards',
+          src: '../images/chess-masters/create_puzzles_boards.png',
+          alt: 'Chess Masters - Create Your Own Puzzles, Boards and Analyse',
+          title: 'Custom Puzzle Studio',
+          tag: 'Create & Analyse',
+          headline: 'Create Your Own Puzzles & Boards',
+          subtext: 'Build, edit, and save multi-step custom puzzles and board positions in your personal Puzzle Library.'
+        },
+        {
+          id: 'game-review-analysis',
+          src: '../images/chess-masters/game_review_analysis.png',
+          alt: 'Chess Masters - Review Your Chess and Analyse',
+          title: 'Game Review',
+          tag: 'Post-Game Analysis',
+          headline: 'Review Your Chess & Analyse Moves',
+          subtext: 'Inspect Player vs Coach move breakdowns across Best, Excellent, Good, Inaccuracy, Mistake, and Blunder with a live Evaluation Chart.'
+        },
+        {
+          id: 'advanced-statistics',
+          src: '../images/chess-masters/advanced_statistics.png',
+          alt: 'Chess Masters - Advanced Statistics and Move Quality Analysis',
+          title: 'Advanced Statistics',
           tag: 'Performance Insights',
-          headline: 'Performance & Move Quality',
-          subtext: 'Track Average and Best Accuracy, 10-game Accuracy Trends, and detailed Move Quality breakdowns across Best, Excellent, Good, Inaccuracy, Mistake, and Blunder.'
+          headline: 'Advanced Statistics & Accuracy Trends',
+          subtext: 'Track Average and Best Accuracy, multi-game Accuracy Trends, and full Move Quality Analysis charts.'
         }
       ];
 
