@@ -510,7 +510,7 @@
           <span class="meta-divider">•</span>
           <span class="meta-item"><strong>Effective Date:</strong> October 6, 2026</span>
           <span class="meta-divider">•</span>
-          <span class="meta-item"><strong>Last Updated:</strong> October 6, 2026</span>
+          <span class="meta-item"><strong>Last Updated:</strong> December 14, 2026</span>
         </div>
 
         <div class="terms-commitment">
@@ -548,8 +548,8 @@
           </p>
           <p>You may <strong>not</strong>:</p>
           <ul>
-            <li>Copy, modify, reverse engineer, decompile, disassemble, or attempt to extract the source code of the App (except to the extent such restrictions are expressly prohibited by applicable law).</li>
-            <li>Bypass, tamper with, or circumvent any security, encryption, entitlement verification, or referral validation mechanisms within the App.</li>
+            <li>Copy, modify, reverse engineer, decompile, disassemble, or attempt to extract the source code of the App (except to the extent such restrictions are expressly permitted by applicable law).</li>
+            <li>Bypass, tamper with, or circumvent any security, entitlement verification, or purchase validation mechanisms within the App.</li>
             <li>Rent, lease, sublicense, sell, or redistribute the App to any third party.</li>
           </ul>
         </section>
@@ -574,7 +574,7 @@
             <li>
               <strong>Local On-Device Storage:</strong>
               <ul>
-                <li>By default, all financial records you enter—including transactions, income, expenses, transfers, accounts, categories, budgets, recurring rules, and receipt images—are stored locally on your Android device inside the App's private database.</li>
+                <li>By default, all financial records you enter—including transactions, income, expenses, transfers, accounts, categories, budgets, recurring rules, and receipt images—are stored locally on your Android device inside the App's private storage.</li>
                 <li>Karmakar Developers does <strong>not</strong> store or have access to your local transaction database on its servers.</li>
               </ul>
             </li>
@@ -588,7 +588,7 @@
             <li>
               <strong>Optional Google Drive Sync (Pro Feature):</strong>
               <ul>
-                <li>When you link your Google Account and enable <strong>Google Drive Sync</strong> (manual or automatic), the App uploads and restores your transaction backup file (<code>expense_insights_backup.csv</code>) directly to and from your own personal Google Drive account using the narrow <code>drive.file</code> permission scope.</li>
+                <li>When you link your Google Account and enable <strong>Google Drive Sync</strong> (manual or automatic), the App uploads and restores your transaction backup file directly to and from your own personal Google Drive account using the narrow <code>drive.file</code> permission scope.</li>
                 <li>Note that receipt attachment photos are stored locally on your device and are not included in CSV cloud backups.</li>
                 <li>Google Drive availability, storage quotas, and account access are governed by Google LLC's Terms of Service.</li>
               </ul>
@@ -596,55 +596,54 @@
           </ol>
         </section>
 
-        <!-- 6. Expense Insights Pro & In-App Purchases -->
+        <!-- 6. Expense Insights Pro & In-App Purchases (Google Play Billing & RevenueCat) -->
         <section id="payments-and-purchases">
-          <h2>6. Expense Insights Pro &amp; In-App Purchases</h2>
+          <h2>6. Expense Insights Pro &amp; In-App Purchases (Google Play Billing &amp; RevenueCat)</h2>
           <p>
-            Expense Insights offers core expense tracking features for free (with no third-party advertisements) and offers an optional <strong>Expense Insights Pro</strong> upgrade (such as unlockable Google Drive Sync and Pro features).
+            Expense Insights offers core expense tracking features for free (with no third-party advertisements) and offers an optional <strong>Expense Insights Pro</strong> upgrade (unlocking features such as Google Drive Sync, Home Screen Widgets, and Pro capabilities).
           </p>
           <ol>
             <li>
-              <strong>Google Play Billing &amp; Live Pricing:</strong>
+              <strong>Google Play Billing, RevenueCat &amp; Live Pricing:</strong>
               <ul>
-                <li>All paid purchases of <strong>Expense Insights Pro</strong> (<code>com.karmakar.expense.pro.lifetime</code>) are processed exclusively through <strong>Google Play Billing</strong>.</li>
-                <li>The purchase price displayed in the App is fetched dynamically from Google Play in your local currency and region. Applicable taxes, if any, are calculated by Google Play at checkout.</li>
+                <li>All paid purchases of <strong>Expense Insights Pro</strong> are processed securely through <strong>Google Play Billing</strong> and verified/managed using <strong>RevenueCat</strong>.</li>
+                <li>The purchase price displayed in the App is fetched dynamically from Google Play via RevenueCat in your local currency and region. Applicable taxes, if any, are calculated by Google Play at checkout.</li>
               </ul>
             </li>
             <li>
-              <strong>One-Time / Lifetime Pro Access &amp; Account Binding:</strong>
+              <strong>Account Binding &amp; Restoring Purchases:</strong>
               <ul>
-                <li>You must be signed in with a valid Google Account inside the App to purchase or restore <strong>Expense Insights Pro</strong>.</li>
-                <li>Your Pro purchase entitlement is linked to the Google Account email address signed into the App at the time of purchase (<code>customerEmail</code>) and the Google Play Order ID (<code>GPA.xxxx</code>).</li>
-                <li>To restore your Pro access on a new or reset device, sign in to the App using the <strong>same Google Account</strong> used at the time of purchase and tap <strong>Restore</strong>.</li>
+                <li>You must be signed in with a valid Google Account inside the App to purchase, activate, or restore <strong>Expense Insights Pro</strong>.</li>
+                <li>Your Pro purchase entitlement is associated with your authenticated account and verified against your Google Play purchase receipt via RevenueCat.</li>
+                <li>To restore your Pro access on a new or reset device, sign in to the App using the <strong>same Google Account</strong> used at the time of purchase and tap <strong>Restore Purchase</strong>.</li>
               </ul>
             </li>
             <li>
               <strong>Pending Payments:</strong>
               <ul>
-                <li>If your payment method requires delayed confirmation (for example, UPI approval, net banking, or slow payment verification), Google Play may mark the transaction as <strong>Pending</strong>.</li>
-                <li>Pro features will unlock only after Google Play confirms that the payment status has transitioned from <strong>Pending</strong> to <strong>Purchased</strong>. You can check the updated status at any time using the <strong>Check Pending Payment</strong> button on the <strong>Expense Insights Pro</strong> screen.</li>
+                <li>If your payment method requires delayed confirmation (for example, UPI approval, net banking, or delayed payment verification), Google Play may mark the transaction as <strong>Pending</strong>.</li>
+                <li>Pro features unlock only after Google Play confirms that the payment has completed. You can re-check pending purchase status from the <strong>Expense Insights Pro</strong> screen.</li>
               </ul>
             </li>
             <li>
               <strong>Refunds &amp; Entitlement Revocation:</strong>
               <ul>
-                <li>All billing inquiries, payment disputes, and refund requests are subject to the <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener noreferrer">Google Play Refund Policies</a>.</li>
-                <li>If a purchase is refunded, canceled, charged back, or revoked through Google Play, your <strong>Expense Insights Pro</strong> entitlement and associated Pro features (such as automatic Google Drive Sync) will be deactivated.</li>
+                <li>All billing inquiries, payment disputes, and refund requests are subject to <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener noreferrer">Google Play Refund Policies</a>.</li>
+                <li>If a purchase is refunded, canceled, charged back, or revoked through Google Play, your <strong>Expense Insights Pro</strong> entitlement and associated Pro features (such as automatic Google Drive Sync) will automatically deactivate.</li>
               </ul>
             </li>
           </ol>
         </section>
 
-        <!-- 7. Referral Program ("Refer & Unlock Premium") & Promotional Access -->
-        <section id="referral-program">
-          <h2>7. Referral Program ("Refer &amp; Unlock Premium") &amp; Promotional Access</h2>
+        <!-- 7. Promotional & Time-Limited Entitlements -->
+        <section id="promotional-entitlements">
+          <h2>7. Promotional &amp; Time-Limited Entitlements</h2>
           <p>
-            Expense Insights may offer a referral reward program allowing signed-in users to share a unique referral code with friends to earn time-limited or promotional <strong>Expense Insights Pro</strong> access:
+            Expense Insights may from time to time grant promotional or time-limited <strong>Expense Insights Pro</strong> access:
           </p>
           <ul>
-            <li><strong>Valid Referrals Only:</strong> Referral credits are awarded only when a genuine new user signs in with a valid Google Account and redeems a valid referral code in accordance with the in-app program rules.</li>
-            <li><strong>Time-Limited Entitlements:</strong> Promotional or referral-based Pro access is valid until the expiration timestamp (<code>expiredAt</code>) associated with the reward. Once the reward period expires, Pro access automatically transitions to inactive unless extended or upgraded via a Lifetime Pro purchase.</li>
-            <li><strong>Anti-Abuse &amp; Fraud Prevention:</strong> Creating fake, duplicate, automated, or self-referred accounts to manipulate referral counts is strictly prohibited. We reserve the right to revoke referral rewards or suspend cloud entitlement access if fraudulent or abusive activity is detected.</li>
+            <li><strong>Time-Limited Access:</strong> Any promotional or time-limited entitlement remains active only until its scheduled expiration date, after which Pro access automatically reverts to inactive unless upgraded through a paid purchase.</li>
+            <li><strong>Fair Use &amp; Anti-Abuse:</strong> Automated abuse, unauthorized entitlement tampering, or fraudulent account creation is strictly prohibited. We reserve the right to revoke promotional entitlements or suspend cloud entitlement access if abuse is detected.</li>
           </ul>
         </section>
 
@@ -662,11 +661,11 @@
         <section id="app-lock-security">
           <h2>9. App Lock &amp; Device Security</h2>
           <p>
-            Expense Insights includes an optional <strong>App Lock</strong> feature utilizing your device's native Biometric / PIN authentication (<code>BiometricPrompt</code>).
+            Expense Insights includes an optional <strong>App Lock</strong> feature utilizing your device's native Biometric / PIN authentication.
           </p>
           <ul>
             <li>You are responsible for maintaining the security of your device, device passcode, and linked Google Account.</li>
-            <li>Note that Android's system-level security relies on your device not being rooted or running modified firmware.</li>
+            <li>System-level biometric security depends on the integrity of your Android operating system and device security settings.</li>
           </ul>
         </section>
 
@@ -683,7 +682,7 @@
           <h2>11. App Updates &amp; Service Availability</h2>
           <ul>
             <li><strong>In-App Updates:</strong> The App may check for updates via the Google Play In-App Updates API and prompt you to download and install newer versions to improve stability, security, and features.</li>
-            <li><strong>Modifications:</strong> We reserve the right to add, modify, or discontinue specific features, cloud services, or promotional programs at any time without liability. Core local expense tracking remains accessible on your device.</li>
+            <li><strong>Modifications:</strong> We reserve the right to add, modify, or discontinue specific features, third-party integrations, or promotional programs at any time without liability. Core local expense tracking remains accessible on your device.</li>
           </ul>
         </section>
 
@@ -697,7 +696,7 @@
           <ol>
             <li>THE APP WILL BE UNINTERRUPTED, TIMELY, SECURE, OR ERROR-FREE;</li>
             <li>ANY CALCULATIONS, CHARTS, VOICE PARSING, OR DATA IMPORTS/EXPORTS WILL BE FREE OF ERRORS; OR</li>
-            <li>THIRD-PARTY SERVICES (INCLUDING GOOGLE DRIVE, GOOGLE PLAY BILLING, OR FIREBASE) WILL BE AVAILABLE AT ALL TIMES.</li>
+            <li>THIRD-PARTY SERVICES (INCLUDING GOOGLE DRIVE, GOOGLE PLAY BILLING, REVENUECAT, OR FIREBASE AUTHENTICATION) WILL BE AVAILABLE AT ALL TIMES.</li>
           </ol>
         </section>
 
@@ -716,8 +715,9 @@
         <section id="termination-account-deletion">
           <h2>14. Termination &amp; Account Deletion</h2>
           <ul>
-            <li><strong>By You:</strong> You may stop using the App at any time by resetting your local data (<strong>Settings &gt; Danger &gt; Reset App &amp; Restart Setup</strong>), deleting your Google Drive backup (<strong>Settings &gt; Google Drive Sync &gt; Delete Data from Google Drive</strong>), and uninstalling the App. You may also request deletion of your cloud account/entitlement records by emailing <a href="mailto:developers.karmakar@gmail.com">developers.karmakar@gmail.com</a>.</li>
-            <li><strong>By Us:</strong> We may suspend or terminate access to cloud-based features (such as entitlement/referral verification) if you materially breach these Terms or engage in fraudulent activity.</li>
+            <li><strong>In-App Account Deletion:</strong> If you are signed in with Google, you can permanently delete your account inside the App via <strong>Settings &gt; Account &amp; Profile Details &gt; Menu (⋮) &gt; Delete Account</strong>. This removes your authentication account, clears synced subscriber attributes from RevenueCat, and resets local profile and entitlement status. <em>(Deleting your app account does not erase Google Play billing history or entitle you to a refund.)</em></li>
+            <li><strong>Local Data &amp; Drive Cleanup:</strong> You may reset local data (<strong>Settings &gt; Reset App &amp; Restart Setup</strong>), delete your Google Drive backup (<strong>Settings &gt; Google Drive Sync &gt; Delete Data from Google Drive</strong>), and uninstall the App at any time. You may also request account deletion assistance by emailing <a href="mailto:developers.karmakar@gmail.com">developers.karmakar@gmail.com</a>.</li>
+            <li><strong>By Us:</strong> We may suspend or terminate access to cloud-based features (such as authentication or entitlement verification) if you materially breach these Terms or engage in fraudulent activity.</li>
           </ul>
         </section>
 
