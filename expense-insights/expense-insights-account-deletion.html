@@ -66,151 +66,6 @@
         box-sizing: border-box;
       }
 
-      .self-service-box {
-        background: linear-gradient(135deg, #ffffff 0%, #f4fbf5 100%);
-        border: 1.5px solid var(--color-accent-border);
-        border-radius: var(--radius-lg);
-        box-shadow: 0 4px 18px rgba(0, 69, 13, 0.08);
-        padding: 24px;
-        margin-top: 24px;
-        margin-bottom: 28px;
-        position: relative;
-        overflow: hidden;
-        max-width: 100%;
-        box-sizing: border-box;
-      }
-
-      .self-service-box::before {
-        content: "";
-        position: absolute;
-        top: 0;
-        left: 0;
-        right: 0;
-        height: 4px;
-        background: linear-gradient(90deg, var(--color-brand) 0%, var(--color-accent) 100%);
-      }
-
-      .datacenter-header {
-        display: flex;
-        align-items: center;
-        gap: 14px;
-        margin-bottom: 14px;
-      }
-
-      .datacenter-logo-wrap {
-        width: 48px;
-        height: 48px;
-        border-radius: 12px;
-        background: #ffffff;
-        border: 1.5px solid var(--color-accent-border);
-        box-shadow: 0 2px 8px rgba(0, 69, 13, 0.1);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        flex-shrink: 0;
-        overflow: hidden;
-      }
-
-      .datacenter-logo-wrap img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-      }
-
-      .datacenter-title-wrap {
-        flex: 1;
-        min-width: 0;
-        max-width: 100%;
-      }
-
-      .datacenter-title {
-        font-family: var(--font-heading);
-        font-size: 16px;
-        font-weight: 800;
-        color: var(--color-brand);
-        display: flex;
-        align-items: center;
-        gap: 8px;
-        flex-wrap: wrap;
-        word-break: break-word;
-      }
-
-      .datacenter-badge {
-        font-size: 10.5px;
-        font-weight: 700;
-        background-color: var(--color-accent-light);
-        color: var(--color-brand);
-        border: 1px solid var(--color-accent-border);
-        padding: 2px 8px;
-        border-radius: 9999px;
-        letter-spacing: 0.04em;
-        text-transform: uppercase;
-        display: inline-flex;
-        align-items: center;
-        gap: 4px;
-        white-space: nowrap;
-      }
-
-      .datacenter-subtitle {
-        font-size: 13px;
-        color: var(--color-text-muted);
-        margin-top: 2px;
-        word-break: break-word;
-      }
-
-      .datacenter-features {
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: 10px;
-        margin: 14px 0 16px 0;
-      }
-
-      @media (min-width: 600px) {
-        .datacenter-features {
-          grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-        }
-      }
-
-      .datacenter-feature-item {
-        display: flex;
-        align-items: flex-start;
-        gap: 10px;
-        background: rgba(255, 255, 255, 0.9);
-        border: 1px solid rgba(0, 69, 13, 0.1);
-        border-radius: var(--radius-md);
-        padding: 10px 12px;
-      }
-
-      .datacenter-feature-icon {
-        color: var(--color-brand);
-        font-size: 18px;
-        margin-top: 1px;
-        flex-shrink: 0;
-      }
-
-      .datacenter-feature-text {
-        font-size: 13px;
-        line-height: 1.45;
-        color: var(--color-text-main);
-      }
-
-      .datacenter-note {
-        font-size: 12.5px;
-        color: var(--color-text-muted);
-        line-height: 1.5;
-        margin-bottom: 16px;
-        display: flex;
-        align-items: flex-start;
-        gap: 6px;
-      }
-
-      .datacenter-actions {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-        flex-wrap: wrap;
-      }
-
       .form-group {
         margin-bottom: 24px;
       }
@@ -374,17 +229,6 @@
           padding: 20px 14px;
           border-radius: var(--radius-md);
         }
-        .self-service-box {
-          padding: 18px 14px;
-          border-radius: var(--radius-md);
-          margin-top: 18px;
-          margin-bottom: 22px;
-        }
-        .datacenter-header {
-          flex-direction: column;
-          align-items: flex-start;
-          gap: 10px;
-        }
         .btn-submit-delete {
           font-size: 15px;
           padding: 12px 18px;
@@ -424,61 +268,6 @@
       <p style="color: var(--color-text-secondary); font-size: 15px; line-height: 1.6; word-break: break-word;">
         Submit a request to permanently delete your account and associated data for <strong>Expense Insights</strong>.
       </p>
-
-      <!-- Data Center Self-Service Portal Notice -->
-      <div class="self-service-box">
-        <div class="datacenter-header">
-          <div class="datacenter-logo-wrap">
-            <img src="../images/karmakar-developers-logo.png" alt="Karmakar Developers Logo" />
-          </div>
-          <div class="datacenter-title-wrap">
-            <div class="datacenter-title">
-              <span>Karmakar Developers Data Center</span>
-              <span class="datacenter-badge">
-                <span class="material-symbols-outlined" style="font-size: 13px;">bolt</span>
-                Instant &amp; Recommended
-              </span>
-            </div>
-            <div class="datacenter-subtitle">
-              Official self-service privacy &amp; instant account deletion portal
-            </div>
-          </div>
-        </div>
-
-        <div class="datacenter-features">
-          <div class="datacenter-feature-item">
-            <span class="material-symbols-outlined datacenter-feature-icon">visibility</span>
-            <div class="datacenter-feature-text">
-              <strong>See Collected Data:</strong> Inspect account details and records collected by the app.
-            </div>
-          </div>
-          <div class="datacenter-feature-item">
-            <span class="material-symbols-outlined datacenter-feature-icon">delete_forever</span>
-            <div class="datacenter-feature-text">
-              <strong>Instant Deletion:</strong> Delete your own data yourself in real-time without waiting.
-            </div>
-          </div>
-        </div>
-
-        <div class="datacenter-note">
-          <span class="material-symbols-outlined" style="font-size: 16px; color: var(--color-brand); margin-top: 1px; flex-shrink: 0;">lightbulb</span>
-          <span><strong>Recommendation:</strong> Try the Data Center portal first for immediate deletion. If you encounter any issue, submit the request form below.</span>
-        </div>
-
-        <div class="datacenter-actions">
-          <a
-            id="launch-datacenter-link"
-            href="https://admin-portal.karmakar-developers.workers.dev/data-center"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn-primary"
-            style="display: inline-flex; align-items: center; gap: 8px; font-weight: 700; padding: 10px 22px; font-size: 14px; text-decoration: none; box-shadow: 0 2px 10px rgba(0, 69, 13, 0.22);"
-          >
-            <span>Launch Data Center</span>
-            <span class="material-symbols-outlined" style="font-size: 17px;">open_in_new</span>
-          </a>
-        </div>
-      </div>
 
       <!-- Static HTML Form that posts to Google Form backend -->
       <div class="deletion-card" id="form-card">
@@ -750,35 +539,6 @@
           formCard.style.display = 'none';
           successCard.style.display = 'block';
           window.scrollTo({ top: successCard.offsetTop - 80, behavior: 'smooth' });
-        }
-
-        // Dynamically resolve Data Center link from manifest.json (same logic as site-directory/index.html)
-        var dataCenterBtn = document.getElementById('launch-datacenter-link');
-        if (dataCenterBtn) {
-          fetch('../site-directory/manifest.json', { cache: 'no-cache' })
-            .then(function (res) {
-              if (res.ok) return res.json();
-              throw new Error('Manifest not found');
-            })
-            .then(function (data) {
-              if (data) {
-                var base = (
-                  data.KARMAKAR_DEVELOPERS_BASE_URL ||
-                  data.karmakarDevelopersBaseUrl ||
-                  data.cloudflareBaseUrl ||
-                  'https://admin-portal.karmakar-developers.workers.dev'
-                ).replace(/\/+$/, '');
-                var linkItem = (data.externalLinks || []).find(function (item) {
-                  return item.path === '/data-center' || (item.title && item.title.toLowerCase().includes('data center'));
-                });
-                var path = linkItem && linkItem.path ? linkItem.path : '/data-center';
-                if (!path.startsWith('/')) path = '/' + path;
-                dataCenterBtn.href = base + path;
-              }
-            })
-            .catch(function () {
-              // Keeps the fallback href
-            });
         }
       })();
     </script>
