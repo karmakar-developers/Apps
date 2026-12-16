@@ -5,7 +5,7 @@
 **App Name:** Chess Masters  
 **Package Name:** `com.karmakardevelopers.chess`  
 **Developer:** Karmakar Developers  
-**Contact Email:** [developers.karmakar@gmail.com](mailto:developers.karmakar@gmail.com) (In-App Support: [karmakar.developers@gmail.com](mailto:karmakar.developers@gmail.com))
+**Contact Email:** [developers.karmakar@gmail.com](mailto:developers.karmakar@gmail.com) (In-App Support: [developers.karmakar@gmail.com](mailto:developers.karmakar@gmail.com))
 
 ---
 
@@ -163,5 +163,5 @@ If you have questions, support inquiries, or legal notices regarding these Terms
 
 - **Developer:** Karmakar Developers  
 - **Legal & Privacy Email:** [developers.karmakar@gmail.com](mailto:developers.karmakar@gmail.com)  
-- **Support Email:** [karmakar.developers@gmail.com](mailto:karmakar.developers@gmail.com)  
+- **Support Email:** [developers.karmakar@gmail.com](mailto:developers.karmakar@gmail.com)  
 - **Application:** Chess Masters (`com.karmakardevelopers.chess`)

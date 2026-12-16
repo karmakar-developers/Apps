@@ -5,7 +5,7 @@
 **App Name:** Chess Masters  
 **Package Name:** `com.karmakardevelopers.chess`  
 **Developer:** Karmakar Developers  
-**Contact Email:** [developers.karmakar@gmail.com](mailto:developers.karmakar@gmail.com) (In-App Support: [karmakar.developers@gmail.com](mailto:karmakar.developers@gmail.com))
+**Contact Email:** [developers.karmakar@gmail.com](mailto:developers.karmakar@gmail.com) (In-App Support: [developers.karmakar@gmail.com](mailto:developers.karmakar@gmail.com))
 
 ---
 
@@ -71,7 +71,7 @@ Chess Masters uses Android's system **Text-to-Speech (TTS)** framework (such as 
 - Voice synthesis occurs through your device's installed TTS service. Chess Masters does **not** record voice input or access your microphone.
 
 ### F. Customer Support & Platform Services
-- **Contact Us (Support Email):** If you tap **Contact Us** in the **About** screen, the App prepares a draft email in your device's email app addressed to `karmakar.developers@gmail.com` pre-filled with your account email/display name (if signed in), Pro status, active product ID, app version, device model, and Android version. Nothing is transmitted unless you choose to send the email.
+- **Contact Us (Support Email):** If you tap **Contact Us** in the **About** screen, the App prepares a draft email in your device's email app addressed to `developers.karmakar@gmail.com` pre-filled with your account email/display name (if signed in), Pro status, active product ID, app version, device model, and Android version. Nothing is transmitted unless you choose to send the email.
 - **Google Play In-App Updates & In-App Review:** Used to check for official App updates (configurable in Settings) and allow you to submit Play Store ratings/reviews via **Send Feedback**. Standard platform and network metadata (such as IP address and app/OS version) may be processed temporarily by **Google LLC** and our infrastructure providers to fulfill requests, maintain security, and prevent fraud.
 
 ---
@@ -190,7 +190,7 @@ If you have any questions, concerns, or deletion requests regarding this Privacy
 
 - **Developer:** Karmakar Developers  
 - **Privacy & Deletion Email:** [developers.karmakar@gmail.com](mailto:developers.karmakar@gmail.com)  
-- **Support Email:** [karmakar.developers@gmail.com](mailto:karmakar.developers@gmail.com)  
+- **Support Email:** [developers.karmakar@gmail.com](mailto:developers.karmakar@gmail.com)  
 - **Application:** Chess Masters (`com.karmakardevelopers.chess`)
 
 ---
