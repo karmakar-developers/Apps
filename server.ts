@@ -29,6 +29,14 @@ async function startServer() {
     next();
   });
 
+  // Redirect /net-worth to /net-worth/ for canonical directory routing
+  app.get("/net-worth", (req, res, next) => {
+    if (req.path === "/net-worth") {
+      return res.redirect(301, "/net-worth/");
+    }
+    next();
+  });
+
   // Redirect /site-directory to /site-directory/ for canonical directory routing
   app.get("/site-directory", (req, res, next) => {
     if (req.path === "/site-directory") {

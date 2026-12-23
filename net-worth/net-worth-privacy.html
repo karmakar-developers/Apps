@@ -1,0 +1,700 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Net Worth</title>
+    <meta name="description" content="Privacy Policy for Net Worth Android Application by Karmakar Developers." />
+    <link rel="icon" type="image/png" href="../images/karmakar-developers-logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0..1,0" rel="stylesheet">
+    <style>
+      *, *::before, *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html, body {
+        overflow-x: hidden;
+        max-width: 100vw;
+      }
+
+      body {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background-color: #f8faf8;
+        color: #191c1b;
+        line-height: 1.65;
+        font-size: 15px;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      @media (max-width: 580px) {
+        .brand-subtitle {
+          display: none;
+        }
+        .header-container {
+          width: calc(100% - 24px);
+        }
+        .print-btn span:not(.material-symbols-outlined) {
+          display: none;
+        }
+        .print-btn {
+          padding: 6px 8px;
+        }
+        main {
+          width: calc(100% - 24px);
+          padding: 20px 0 40px 0;
+        }
+        .card, .sections-card {
+          padding: 20px 16px;
+          border-radius: 18px;
+        }
+        .meta-details {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 8px;
+        }
+        .meta-divider {
+          display: none;
+        }
+        .info-box {
+          padding: 14px 14px;
+        }
+      }
+
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 30;
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border-bottom: 1px solid #dfe5df;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+      }
+
+      .header-container {
+        width: min(1120px, calc(100% - 40px));
+        margin: 0 auto;
+        height: 64px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .brand-title {
+        font-family: 'Hanken Grotesk', sans-serif;
+        font-weight: 800;
+        font-size: 16px;
+        color: #00450d;
+        letter-spacing: -0.01em;
+      }
+
+      .brand-subtitle {
+        font-size: 12px;
+        color: #596158;
+      }
+
+      .print-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px 14px;
+        border-radius: 9999px;
+        border: 1px solid #dfe5df;
+        background-color: #ffffff;
+        color: #191c1b;
+        font-size: 12px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.2s ease;
+      }
+
+      .print-btn:hover {
+        background-color: #f0f3f0;
+        border-color: #cfd8cf;
+      }
+
+      main {
+        width: min(900px, calc(100% - 40px));
+        margin: 0 auto;
+        padding: 40px 0 64px 0;
+      }
+
+      .card {
+        background-color: #ffffff;
+        border-radius: 24px;
+        padding: 32px;
+        border: 1px solid #dfe5df;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+        margin-bottom: 32px;
+      }
+
+      @media (min-width: 640px) {
+        .card {
+          padding: 40px;
+        }
+      }
+
+      h1 {
+        font-family: 'Hanken Grotesk', sans-serif;
+        font-size: 32px;
+        font-weight: 800;
+        color: #191c1b;
+        letter-spacing: -0.02em;
+        line-height: 1.2;
+        margin-bottom: 8px;
+      }
+
+      @media (min-width: 640px) {
+        h1 {
+          font-size: 38px;
+        }
+      }
+
+      .app-heading-sub {
+        font-family: 'Hanken Grotesk', sans-serif;
+        font-size: 18px;
+        font-weight: 700;
+        color: #00450d;
+        margin-bottom: 14px;
+      }
+
+      .meta-details {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px 12px;
+        font-size: 13px;
+        color: #596158;
+        padding: 12px 16px;
+        background-color: #f8faf8;
+        border-radius: 12px;
+        border: 1px solid #dfe5df;
+        margin-bottom: 20px;
+        max-width: 100%;
+        overflow-wrap: anywhere;
+      }
+
+      .meta-item {
+        max-width: 100%;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+      }
+
+      .meta-item strong {
+        color: #191c1b;
+      }
+
+      .meta-divider {
+        color: #cfd8cf;
+      }
+
+      .privacy-commitment {
+        background-color: rgba(0, 69, 13, 0.04);
+        border: 1px solid rgba(0, 69, 13, 0.15);
+        border-radius: 16px;
+        padding: 18px 20px;
+        color: #191c1b;
+        font-size: 14px;
+        line-height: 1.6;
+      }
+
+      .privacy-commitment strong {
+        color: #00450d;
+      }
+
+      .sections-card {
+        background-color: #ffffff;
+        border-radius: 24px;
+        padding: 32px;
+        border: 1px solid #dfe5df;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+      }
+
+      @media (min-width: 640px) {
+        .sections-card {
+          padding: 40px;
+        }
+      }
+
+      section {
+        padding-top: 28px;
+        padding-bottom: 28px;
+        border-top: 1px solid #f0f3f0;
+      }
+
+      section:first-child {
+        padding-top: 0;
+        border-top: none;
+      }
+
+      section:last-child {
+        padding-bottom: 0;
+      }
+
+      h2 {
+        font-family: 'Hanken Grotesk', sans-serif;
+        font-size: 19px;
+        font-weight: 700;
+        color: #191c1b;
+        letter-spacing: -0.01em;
+        margin-bottom: 12px;
+      }
+
+      h3 {
+        font-family: 'Hanken Grotesk', sans-serif;
+        font-size: 15.5px;
+        font-weight: 700;
+        color: #00450d;
+        letter-spacing: -0.01em;
+        margin-top: 20px;
+        margin-bottom: 10px;
+      }
+
+      p {
+        color: #404941;
+        margin-bottom: 12px;
+      }
+
+      p:last-child {
+        margin-bottom: 0;
+      }
+
+      ul {
+        list-style-type: disc;
+        padding-left: 24px;
+        margin-top: 8px;
+        margin-bottom: 12px;
+        color: #404941;
+      }
+
+      ol {
+        list-style-type: decimal;
+        padding-left: 24px;
+        margin-top: 8px;
+        margin-bottom: 12px;
+        color: #404941;
+      }
+
+      li {
+        margin-bottom: 8px;
+        line-height: 1.6;
+      }
+
+      li:last-child {
+        margin-bottom: 0;
+      }
+
+      li strong {
+        color: #191c1b;
+      }
+
+      code {
+        background-color: #f0f3f0;
+        color: #00450d;
+        padding: 2px 6px;
+        border-radius: 6px;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 12px;
+        font-weight: 600;
+        word-break: break-all;
+        overflow-wrap: anywhere;
+        white-space: normal;
+        display: inline;
+        max-width: 100%;
+      }
+
+      a {
+        color: #007324;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+        word-break: break-all;
+      }
+
+      a:hover {
+        color: #00450d;
+      }
+
+      .info-box {
+        background-color: #f8faf8;
+        border: 1px solid #dfe5df;
+        border-radius: 16px;
+        padding: 16px 20px;
+        margin-top: 14px;
+        font-size: 14px;
+      }
+
+      .info-box div {
+        margin-bottom: 6px;
+        color: #404941;
+      }
+
+      .info-box div:last-child {
+        margin-bottom: 0;
+      }
+
+      .info-box strong {
+        color: #191c1b;
+      }
+
+      .back-nav-link {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        text-decoration: none;
+        color: inherit;
+        transition: opacity 0.2s ease;
+      }
+
+      .back-nav-link:hover {
+        opacity: 0.8;
+      }
+
+      .back-banner {
+        margin-bottom: 20px;
+      }
+
+      .main-back-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 18px;
+        border-radius: 9999px;
+        background-color: #ffffff;
+        border: 1px solid #dfe5df;
+        color: #00450d;
+        font-size: 13.5px;
+        font-weight: 600;
+        text-decoration: none;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+        transition: all 0.2s ease;
+      }
+
+      .main-back-btn:hover {
+        background-color: #f0f6f0;
+        border-color: #c4eec4;
+        transform: translateX(-2px);
+      }
+
+      footer {
+        border-top: 1px solid #dfe5df;
+        background-color: #e9edeb;
+        padding: 24px 0;
+        text-align: center;
+        font-size: 12px;
+        color: #626b64;
+      }
+
+      @media print {
+        header, footer, .print-btn, .back-banner {
+          display: none !important;
+        }
+        body {
+          background-color: #ffffff;
+        }
+        .card, .sections-card {
+          border: none;
+          box-shadow: none;
+          padding: 0;
+        }
+        main {
+          width: 100%;
+          padding: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Top Header with Back Button to App Showcase -->
+    <header>
+      <div class="header-container">
+        <a href="index.html" class="back-nav-link" id="header-back-btn" title="Back to Net Worth Showcase">
+          <span class="material-symbols-outlined" style="font-size: 20px; color: #00450d;">arrow_back</span>
+          <img src="../images/karmakar-developers-logo.png" alt="Karmakar Developers Logo" style="width: 28px; height: 28px; border-radius: 6px; object-fit: cover; flex-shrink: 0;" />
+          <div class="brand">
+            <span class="brand-title">Net Worth</span>
+            <span class="brand-subtitle">• Privacy Policy</span>
+          </div>
+        </a>
+
+        <div>
+          <button class="print-btn" onclick="window.print()">
+            <span class="material-symbols-outlined" style="font-size: 16px;">print</span>
+            <span>Print / Save PDF</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main>
+      <!-- Back Button Banner -->
+      <div class="back-banner">
+        <a href="index.html" class="main-back-btn" id="main-back-btn" title="Return to Net Worth App Showcase">
+          <span class="material-symbols-outlined" style="font-size: 18px;">arrow_back</span>
+          <span>Back to Net Worth Showcase</span>
+        </a>
+      </div>
+
+      <!-- Document Header Card -->
+      <div class="card">
+        <h1>Privacy Policy</h1>
+        <div class="app-heading-sub">Privacy Policy for Net Worth Android Application</div>
+
+        <div class="meta-details">
+          <span class="meta-item"><strong>Developer:</strong> Karmakar Developers</span>
+          <span class="meta-divider">•</span>
+          <span class="meta-item"><strong>Package ID:</strong> <code>com.karmakardevelopers.financialcalculator</code></span>
+          <span class="meta-divider">•</span>
+          <span class="meta-item"><strong>Effective Date:</strong> December 23, 2026</span>
+          <span class="meta-divider">•</span>
+          <span class="meta-item"><strong>Last Updated:</strong> December 23, 2026</span>
+        </div>
+
+        <div class="privacy-commitment">
+          <strong>Privacy Commitment:</strong> Karmakar Developers ("we", "our", or "us") built the <strong>Net Worth</strong> Android application ("App"). This Privacy Policy explains how information is collected, used, stored, protected, and deleted when you use the App, in accordance with Google Play Developer Program policies and applicable data protection laws. By downloading or using the App, you agree to the practices described in this Privacy Policy. If you do not agree, please do not use the App.
+        </div>
+      </div>
+
+      <!-- Sections Container Card -->
+      <div class="sections-card">
+        <!-- 1. Summary of Our Privacy Approach -->
+        <section id="summary-privacy-approach">
+          <h2>1. Summary of Our Privacy Approach</h2>
+          <ul>
+            <li><strong>Local-First Storage:</strong> Your financial entries, assets, liabilities, goals, saved calculations, and preferences are stored directly on your device in private app storage.</li>
+            <li><strong>No Developer Cloud Database:</strong> We do <strong>not</strong> collect, copy, or store your financial entries on Karmakar Developers' servers.</li>
+            <li><strong>No Advertising or Data Sales:</strong> We do <strong>not</strong> display third-party ads, use advertising SDKs, sell your personal data, or share your information with data brokers.</li>
+            <li><strong>Optional Cloud Backup Under Your Control:</strong> Google Sign-In and Google Drive backup are strictly optional. When enabled by you, backups are stored in your own Google Drive account.</li>
+          </ul>
+        </section>
+
+        <!-- 2. Information We Collect and Process -->
+        <section id="information-we-collect">
+          <h2>2. Information We Collect and Process</h2>
+
+          <h3>A. Financial &amp; Planning Data (Stored Locally on Your Device)</h3>
+          <p>
+            When you use the App's calculators, planners, and portfolio tracker, you may enter information such as:
+          </p>
+          <ul>
+            <li>Asset and liability titles, categories, amounts, interest rates, tenures, and recorded dates</li>
+            <li>Historical valuation records you log manually</li>
+            <li>Financial goals and saved calculation scenarios</li>
+            <li>App preferences (such as theme selection, App Lock toggle, and Auto App Update toggle)</li>
+          </ul>
+          <p>
+            This data stays <strong>on your device</strong> unless you explicitly enable and run Google Drive backup. We cannot view or access the data stored on your device.
+          </p>
+
+          <h3>B. Optional Account Information (Google Sign-In)</h3>
+          <p>
+            If you choose to sign in using Google Sign-In (for account management and optional Google Drive sync), we receive limited basic profile information provided by Google:
+          </p>
+          <ul>
+            <li>Account identifier</li>
+            <li>Display name</li>
+            <li>Email address</li>
+            <li>Profile picture URL (if available)</li>
+          </ul>
+          <p>
+            This information is used solely to authenticate your session, display your signed-in account inside the App, and connect Google Drive backup if you authorize it. You can use the App's calculators and local tracking features without signing in.
+          </p>
+
+          <h3>C. Optional Google Drive Backup Data</h3>
+          <p>If you explicitly enable Google Drive Sync and grant permission:</p>
+          <ul>
+            <li>The App creates and reads backup data <strong>solely in a dedicated folder inside your own Google Drive account</strong>.</li>
+            <li>Backups are used only to export, restore, or delete your own App data at your direction.</li>
+            <li>We do <strong>not</strong> access your other Google Drive files, documents, photos, or folders.</li>
+            <li>We do <strong>not</strong> copy your Google Drive backup to our own servers or share it with third parties.</li>
+          </ul>
+
+          <h3>D. Biometric &amp; Screen Lock Data (App Lock Feature)</h3>
+          <p>If you enable the optional <strong>App Lock</strong> feature in Settings:</p>
+          <ul>
+            <li>Authentication is performed exclusively by the standard Android operating system prompt (such as fingerprint, face unlock, PIN, pattern, or password).</li>
+            <li><strong>We never receive, read, store, or transmit your biometric data or screen lock credentials.</strong> The App only receives a success or failure signal from Android.</li>
+          </ul>
+
+          <h3>E. Technical &amp; Service Information</h3>
+          <p>
+            To support optional platform services (such as sign-in, app integrity verification, cloud backup, in-app reviews, and in-app updates), Google Play and Firebase services may process standard technical metadata such as device/app version information, IP address, and service request diagnostics in accordance with their own privacy policies.
+          </p>
+        </section>
+
+        <!-- 3. Permissions Used by the App -->
+        <section id="permissions-used">
+          <h2>3. Permissions Used by the App</h2>
+          <p>
+            The App follows the principle of least privilege and requests only the permissions required for its features:
+          </p>
+          <ul>
+            <li><strong>Internet Access &amp; Network State:</strong> Used only when connecting to optional online services you choose to use (Google Sign-In, Google Drive backup/sync, Google Play In-App Review, and Google Play In-App Updates).</li>
+            <li><strong>Biometric Hardware (Normal Install-Time Permission):</strong> Used only if you enable the optional App Lock feature to invoke Android's standard authentication dialog. No runtime permission dialog is required, and no biometric data leaves your device.</li>
+          </ul>
+          <p>
+            The App does <strong>not</strong> request access to your contacts, SMS messages, call logs, location, camera, microphone, or general device photo/media storage.
+          </p>
+        </section>
+
+        <!-- 4. How We Use Information -->
+        <section id="how-we-use-information">
+          <h2>4. How We Use Information</h2>
+          <p>We use the limited information described above solely to:</p>
+          <ul>
+            <li>Provide core calculators, projections, goal planning, and local net worth tracking</li>
+            <li>Authenticate your optional Google account session</li>
+            <li>Back up and restore your data to/from your own Google Drive account when requested by you</li>
+            <li>Check for and deliver flexible app updates through Google Play (if enabled)</li>
+            <li>Launch Google Play's standard in-app review prompt when you tap Feedback</li>
+            <li>Protect optional cloud and authentication services from abuse and unauthorized use</li>
+          </ul>
+          <p>
+            We do <strong>not</strong> use your information for targeted advertising, profiling, credit scoring, lending decisions, or marketing emails.
+          </p>
+        </section>
+
+        <!-- 5. Google API Services User Data Policy (Limited Use Disclosure) -->
+        <section id="google-api-limited-use">
+          <h2>5. Google API Services User Data Policy (Limited Use Disclosure)</h2>
+          <p>
+            The App's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the <strong>Limited Use</strong> requirements.
+          </p>
+          <p>In particular:</p>
+          <ul>
+            <li>Google account and Google Drive permissions are used only to provide user-facing backup, sync, and account features inside the App.</li>
+            <li>We do <strong>not</strong> transfer Google user data to third parties except as necessary to provide the user-requested feature, comply with applicable law, or protect security.</li>
+            <li>We do <strong>not</strong> use or transfer Google user data for serving ads or for generalized AI/ML model training.</li>
+          </ul>
+        </section>
+
+        <!-- 6. Third-Party Services -->
+        <section id="third-party-services">
+          <h2>6. Third-Party Services</h2>
+          <p>
+            The App relies on the following standard Google services to provide optional functionality. Their collection and processing of technical data are governed by Google's own privacy policies:
+          </p>
+          <ul>
+            <li><strong>Google Sign-In &amp; Firebase Authentication</strong> (optional account sign-in)</li>
+            <li><strong>Google Drive API</strong> (optional user-controlled backup and restore)</li>
+            <li><strong>Firebase App Check</strong> (application integrity and abuse protection)</li>
+            <li><strong>Google Play In-App Review</strong> (standard rating/feedback dialog)</li>
+            <li><strong>Google Play In-App Updates</strong> (standard flexible background app updates)</li>
+          </ul>
+          <p>
+            Please review Google's Privacy Policy here: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+          </p>
+        </section>
+
+        <!-- 7. Data Sharing and Disclosure -->
+        <section id="data-sharing-disclosure">
+          <h2>7. Data Sharing and Disclosure</h2>
+          <p>
+            We do <strong>not</strong> sell, rent, or trade your personal or financial information. Information may only be disclosed in the following limited situations:
+          </p>
+          <ul>
+            <li><strong>At Your Direction:</strong> When you explicitly initiate Google Drive backup/restore or share content via Android's share sheet.</li>
+            <li><strong>Service Providers:</strong> Standard Google platform services listed in Section 6, strictly to execute the features you use.</li>
+            <li><strong>Legal Compliance:</strong> If required by applicable law, court order, or lawful government request.</li>
+          </ul>
+        </section>
+
+        <!-- 8. Data Security -->
+        <section id="data-security">
+          <h2>8. Data Security</h2>
+          <p>We apply reasonable technical and organizational safeguards designed to protect information processed by the App:</p>
+          <ul>
+            <li>Local data is stored within Android's sandboxed, private application storage directory.</li>
+            <li>Network communications with Google and Firebase services are encrypted in transit using standard HTTPS/TLS.</li>
+            <li>Optional App Lock uses Android's built-in biometric and device credential framework.</li>
+            <li>No sensitive backend credentials or private user records are hosted on custom developer servers.</li>
+          </ul>
+          <p>
+            Please note that no method of electronic storage or transmission is completely immune to risk. You are responsible for maintaining the security of your device, lock screen, and Google account credentials.
+          </p>
+        </section>
+
+        <!-- 9. Data Retention and Deletion -->
+        <section id="data-retention-deletion">
+          <h2>9. Data Retention and Deletion</h2>
+          <p>You have full control over your data:</p>
+          <ul>
+            <li><strong>Local Device Data:</strong> Remains on your device until you delete individual records inside the App, clear the App's storage in Android system settings, or uninstall the App.</li>
+            <li><strong>Google Drive Backup:</strong> Remains in your Google Drive until you delete the backup from the Google Drive Sync screen or directly within Google Drive.</li>
+            <li><strong>Revoking Google Drive Access:</strong> You can revoke the App's access to your Google account at any time from your Google Account Security settings (<a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">https://myaccount.google.com/permissions</a>).</li>
+            <li><strong>Account Deletion (In-App):</strong> If you signed in with Google, you can permanently delete your authentication account directly inside the App under <strong>More &gt; Account Management</strong>. Deleting your account removes your authentication record associated with the App. Please note that deleting your account does not automatically delete backup files already stored inside your personal Google Drive, which you may remove manually at any time.</li>
+            <li><strong>Deletion Requests by Email:</strong> If you cannot access the App to delete your account, you may submit a deletion request using the contact details in Section 13.</li>
+          </ul>
+        </section>
+
+        <!-- 10. Children's Privacy -->
+        <section id="childrens-privacy">
+          <h2>10. Children's Privacy</h2>
+          <p>
+            The App is intended for general audiences and is <strong>not</strong> directed to children under the age of 13 (or the minimum age required by applicable law in your country). We do not knowingly collect personal information from children. If you believe a child has provided personal information through the App, please contact us so we can take appropriate action.
+          </p>
+        </section>
+
+        <!-- 11. International Users and Privacy Rights -->
+        <section id="international-privacy-rights">
+          <h2>11. International Users and Privacy Rights</h2>
+          <p>
+            Depending on your region (including under India's Digital Personal Data Protection Act, GDPR, CCPA/CPRA, or similar laws), you may have rights to access, correct, export, delete, or restrict processing of your personal information, and to withdraw consent for optional features (such as Google Drive sync).
+          </p>
+          <p>
+            Because most App data is stored locally on your device or inside your own Google Drive account, you can exercise most of these rights directly inside the App and your Google Account settings. For assistance, please contact us below.
+          </p>
+        </section>
+
+        <!-- 12. Changes to This Privacy Policy -->
+        <section id="changes-to-policy">
+          <h2>12. Changes to This Privacy Policy</h2>
+          <p>
+            We may update this Privacy Policy from time to time to reflect App updates, legal obligations, or Google Play requirements. When we make changes, we will update the "Last Updated" date at the top of this document. Continued use of the App after changes take effect constitutes acceptance of the revised policy.
+          </p>
+        </section>
+
+        <!-- 13. Contact Us -->
+        <section id="contact-us">
+          <h2>13. Contact Us</h2>
+          <p>
+            If you have questions, concerns, or privacy requests regarding <strong>Net Worth</strong>, please contact:
+          </p>
+          <div class="info-box" style="display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+            <img src="../images/karmakar-developers-logo.png" alt="Karmakar Developers" style="width: 52px; height: 52px; border-radius: 12px; object-fit: cover; border: 1px solid #c4eec4; flex-shrink: 0;" />
+            <div style="min-width: 0; max-width: 100%; flex: 1 1 200px; overflow-wrap: anywhere; word-break: break-word;">
+              <div><strong>Developer:</strong> Karmakar Developers</div>
+              <div><strong>Email:</strong> <a href="mailto:developers.karmakar@gmail.com">developers.karmakar@gmail.com</a></div>
+              <div><strong>Application:</strong> Net Worth (<code>com.karmakardevelopers.financialcalculator</code>)</div>
+              <div><strong>Website / Developer Page:</strong> <a href="https://play.google.com/store/apps/dev?id=7347873729731721765" target="_blank" rel="noopener noreferrer">https://play.google.com/store/apps/dev?id=7347873729731721765</a></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div style="margin-bottom: 8px;">
+        <a href="index.html" style="color: #4c554e; margin: 0 10px; font-weight: 500; text-decoration: none;">Net Worth Showcase</a> • 
+        <a href="net-worth-terms.html" style="color: #4c554e; margin: 0 10px; font-weight: 500; text-decoration: none;">Net Worth Terms of Service</a> • 
+        <a href="../index.html" style="color: #4c554e; margin: 0 10px; font-weight: 500; text-decoration: none;">All Apps Directory</a>
+      </div>
+      <div style="display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap;">
+        <img src="../images/karmakar-developers-logo.png" alt="Karmakar Developers" style="width: 18px; height: 18px; border-radius: 4px; vertical-align: middle;" />
+        <span>Karmakar Developers • © 2026 Karmakar Developers. All rights reserved.</span>
+      </div>
+    </footer>
+  </body>
+</html>

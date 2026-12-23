@@ -49,6 +49,21 @@
       "folder": "Chess Masters"
     },
     {
+      "title": "Application Showcase & Features",
+      "path": "net-worth/index.html",
+      "folder": "Net Worth"
+    },
+    {
+      "title": "Privacy Policy",
+      "path": "net-worth/net-worth-privacy.html",
+      "folder": "Net Worth"
+    },
+    {
+      "title": "Terms of Service",
+      "path": "net-worth/net-worth-terms.html",
+      "folder": "Net Worth"
+    },
+    {
       "title": "Applications Directory",
       "path": "index.html",
       "folder": "Main Portal & Directory"
