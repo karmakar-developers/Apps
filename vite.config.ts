@@ -17,6 +17,7 @@ export default defineConfig(() => {
           chessMastersPrivacy: path.resolve(__dirname, 'chess-masters/chess-masters-privacy.html'),
           chessMastersTerms: path.resolve(__dirname, 'chess-masters/chess-masters-terms.html'),
           netWorth: path.resolve(__dirname, 'net-worth/index.html'),
+          netWorthDeletion: path.resolve(__dirname, 'net-worth/Net-Worth-Account-Deletion.html'),
           netWorthPrivacy: path.resolve(__dirname, 'net-worth/net-worth-privacy.html'),
           netWorthTerms: path.resolve(__dirname, 'net-worth/net-worth-terms.html'),
           siteDirectory: path.resolve(__dirname, 'site-directory/index.html'),
